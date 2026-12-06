@@ -82,18 +82,6 @@ Data are derived from two large multicentre clinical trials from the **IMPACT** 
 
 ---
 
-## Repository Structure
-
-```text
-├── Analysis R Notebook.Rmd     # Full reproducible R Markdown analysis pipeline
-├── Project Report.pdf          # Complete academic report, figures, and conference abstract
-├── data/
-│   └── imp_TBI.xlsx            # Imputed IMPACT TBI dataset (if shareable)
-└── README.md                   # Project overview and documentation
-```
-
----
-
 ## References
 
 1. Steyerberg EW, Mushkudiani N, Perel P, et al. *Predicting outcome after traumatic brain injury: development and internal validation of prognostic models based on admission characteristics.* PLOS Medicine. 2008;5(8):e165.
